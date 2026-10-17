@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Style.css">
+  <title>Solicitud de registro | CANELA</title>
+</head>
+<body>
+  <main class="contenedor">
+    <aside class="lado-izquierdo" aria-label="CANELA, Sistema de Inventario">
+      <a class="logo" href="../Login/index.html" aria-label="Volver al inicio de sesión de CANELA">CANELA</a>
+      <div class="contenido-izquierdo">
+        <h1>Control simple para cada movimiento.</h1>
+        <p>Organiza productos, existencias y operaciones desde un solo lugar.</p>
+      </div>
+      <span class="version">Versión 1.0.0</span>
+    </aside>
+
+    <section class="lado-derecho">
+      <header class="barra-superior">
+        <p>Sistema Web Inteligente para la Gestión de Inventarios</p>
+      </header>
+
+      <div class="formulario formulario-registro">
+        <form id="registroForm" novalidate>
+          <header class="encabezado-formulario">
+            <span class="etiqueta">Solicitud de acceso</span>
+            <h2>Solicitud de registro de usuario</h2>
+            <p>Completa la información solicitada para enviar una solicitud de creación de cuenta.</p>
+          </header>
+
+          <div class="cuerpo-formulario">
+            <section class="seccion" aria-labelledby="titulo-personal">
+              <h3 id="titulo-personal">Información personal</h3>
+              <div class="campos campos-personales">
+                <div class="campo"><label for="nombres">Nombres <span aria-hidden="true">*</span></label><input id="nombres" name="nombres" type="text" autocomplete="given-name" required><p class="error" id="error-nombres"></p></div>
+                <div class="campo"><label for="apellidos">Apellidos <span aria-hidden="true">*</span></label><input id="apellidos" name="apellidos" type="text" autocomplete="family-name" required><p class="error" id="error-apellidos"></p></div>
+                <div class="campo"><label for="tipoDocumento">Tipo de documento <span aria-hidden="true">*</span></label><select id="tipoDocumento" name="tipoDocumento" required><option value="">Selecciona una opción</option><option value="CC">Cédula de ciudadanía</option><option value="CE">Cédula de extranjería</option><option value="TI">Tarjeta de identidad</option><option value="PAS">Pasaporte</option></select><p class="error" id="error-tipoDocumento"></p></div>
+                <div class="campo"><label for="documento">Número de documento <span aria-hidden="true">*</span></label><input id="documento" name="documento" type="text" inputmode="numeric" autocomplete="off" required><p class="error" id="error-documento"></p></div>
+                <div class="campo"><label for="fechaNacimiento">Fecha de nacimiento <span aria-hidden="true">*</span></label><input id="fechaNacimiento" name="fechaNacimiento" type="date" required><p class="error" id="error-fechaNacimiento"></p></div>
+              </div>
+            </section>
+
+            <section class="seccion" aria-labelledby="titulo-contacto">
+              <h3 id="titulo-contacto">Información de contacto</h3>
+              <div class="campos campos-contacto">
+                <div class="campo campo-amplio"><label for="correo">Correo electrónico <span aria-hidden="true">*</span></label><input id="correo" name="correo" type="email" autocomplete="email" placeholder="ejemplo@correo.com" required><p class="error" id="error-correo"></p></div>
+                <div class="campo"><label for="telefono">Número de teléfono <span aria-hidden="true">*</span></label><input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="300 000 0000" required><p class="error" id="error-telefono"></p></div>
+              </div>
+            </section>
+
+            <section class="seccion" aria-labelledby="titulo-acceso">
+              <h3 id="titulo-acceso">Información de acceso</h3>
+              <div class="campos campos-acceso">
+                <div class="campo"><label for="usuario">Nombre de usuario <span aria-hidden="true">*</span></label><input id="usuario" name="usuario" type="text" autocomplete="username" required><p class="error" id="error-usuario"></p></div>
+                <div class="campo"><label for="contrasena">Contraseña <span aria-hidden="true">*</span></label><div class="entrada-password"><input id="contrasena" name="contrasena" type="password" autocomplete="new-password" required aria-describedby="seguridad error-contrasena"><button class="boton-ojo" type="button" data-toggle-password aria-label="Mostrar contraseña" title="Mostrar contraseña">◉</button></div><div id="seguridad" class="seguridad" aria-live="polite"></div><p class="error" id="error-contrasena"></p></div>
+                <div class="campo"><label for="confirmarContrasena">Confirmar contraseña <span aria-hidden="true">*</span></label><div class="entrada-password"><input id="confirmarContrasena" name="confirmarContrasena" type="password" autocomplete="new-password" required><button class="boton-ojo" type="button" data-toggle-password aria-label="Mostrar contraseña" title="Mostrar contraseña">◉</button></div><p class="error" id="error-confirmarContrasena"></p></div>
+              </div>
+            </section>
+          </div>
+
+          <footer class="acciones">
+            <a class="boton boton-secundario" href="../Login/index.html">Cancelar</a>
+            <button id="enviarSolicitud" class="boton boton-principal" type="submit">Enviar solicitud</button>
+          </footer>
+        </form>
+
+        <section id="estadoExito" class="estado-exito" hidden aria-live="polite">
+          <span class="etiqueta">Solicitud recibida</span>
+          <h2>Solicitud enviada correctamente</h2>
+          <p>Tu solicitud de registro ha sido enviada para revisión. Recibirás información sobre el estado de tu solicitud cuando sea procesada.</p>
+          <a class="boton boton-principal" href="../Login/index.html">Volver al inicio de sesión</a>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

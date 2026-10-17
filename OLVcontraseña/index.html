@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Recuperar contraseña | CANELA</title>
+</head>
+<body>
+  <main class="contenedor">
+    <aside class="lado-izquierdo" aria-label="CANELA">
+      <a class="logo" href="../Login/index.html" aria-label="Volver al inicio de sesión de CANELA">CANELA</a>
+      <div class="contenido-izquierdo">
+        <h1>Tu operación continúa segura.</h1>
+        <p>Recupera el acceso a CANELA y vuelve a gestionar tu inventario.</p>
+      </div>
+      <span class="version">Versión 1.0.0</span>
+    </aside>
+
+    <section class="lado-derecho">
+      <header class="barra-superior">
+        <p>Sistema Web Inteligente para la Gestión de Inventarios</p>
+      </header>
+
+      <div class="formulario formulario-recuperacion" aria-labelledby="titulo-recuperacion">
+        <header class="encabezado-formulario">
+          <span class="etiqueta">Recuperación de acceso</span>
+          <h2 id="titulo-recuperacion">¿Olvidaste tu contraseña?</h2>
+          <p>Ingresa tu correo electrónico y te enviaremos las instrucciones para restablecer tu contraseña.</p>
+        </header>
+
+        <form id="formRecuperacion" novalidate>
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" autocomplete="email" aria-describedby="mensajeError" required>
+          <p id="mensajeError" class="mensaje-error" role="alert" aria-live="polite"></p>
+          <button type="submit">Enviar instrucciones</button>
+        </form>
+
+        <footer class="acciones">
+          <a class="enlace-volver" href="../Login/index.html">Volver al inicio de sesión</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

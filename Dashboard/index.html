@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3f6fa">
+  <title>Dashboard | CANELA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-dashboard">
+  <div id="dashboard-app">
+    <aside class="barra-lateral" aria-label="Navegación principal">
+      <a class="marca" href="index.html" aria-label="CANELA, dashboard">
+        <span class="marca-icono" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M18 4.5c-7 4.2-10.5 9-10.5 14.2 0 5.6 4.3 9.8 10.5 12.8 6.2-3 10.5-7.2 10.5-12.8C28.5 13.5 25 8.7 18 4.5Z" stroke="currentColor" stroke-width="2"/>
+            <path d="M18 29V12m0 9c-2.1-2.5-4.2-4-6.5-4.6M18 18c2-2.2 4.2-3.5 6.5-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="nombre-marca">CANELA<span class="descripcion-marca">GESTIÓN DE INVENTARIO</span></span>
+      </a>
+
+      <button class="boton-menu-movil" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="menu-navegacion">
+        <span aria-hidden="true">⋮</span>
+      </button>
+
+      <div class="menu-movil" id="menu-navegacion">
+      <div class="etiqueta-seccion">Espacio de trabajo</div>
+      <nav class="menu-principal" aria-label="Secciones">
+
+        <span class="item-menu" href="index.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span></span>
+        <span class="item-menu" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 7 8-4 8 4-8 4-8-4Z"/><path d="M4 12l8 4 8-4M4 17l8 4 8-4"/></svg><span>Productos</span></span>
+        <span class="item-menu" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16v14H4z"/><path d="M8 6.5V4h8v2.5M8 11h8m-8 4h5"/></svg><span>Inventario</span></span>
+        <span class="item-menu" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5h18M5 20V9l7-5 7 5v11M9 20v-6h6v6M8 10h.01M16 10h.01"/></svg><span>Proveedores</span></span>
+        <span class="item-menu" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg><span>Alertas</span></span>
+        <span class="item-menu" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V11m8 8.5V4.5m8 15v-6"/><path d="M2.5 20.5h19"/></svg><span>Reportes</span></span>
+      </nav>
+
+      <div class="etiqueta-seccion seccion-secundaria">Administración</div>
+      <nav class="menu-principal" aria-label="Administración">
+        <span class="item-menu" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20M9.5 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7-7.5a4 4 0 0 1 0 7.5m1 3.5h1a4 4 0 0 1 4 4V20"/></svg><span>Usuarios</span></span>
+        <span class="item-menu" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1a1.7 1.7 0 0 1-2.4 2.4l-.1-.1a1.7 1.7 0 0 0-2.9 1.2v.2a1.7 1.7 0 0 1-3.4 0v-.2a1.7 1.7 0 0 0-2.9-1.2l-.1.1a1.7 1.7 0 0 1-2.4-2.4l.1-.1a1.7 1.7 0 0 0-1.2-2.9H4a1.7 1.7 0 0 1 0-3.4h.2a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a1.7 1.7 0 0 1 2.4-2.4l.1.1a1.7 1.7 0 0 0 2.9-1.2V2a1.7 1.7 0 0 1 3.4 0v.2a1.7 1.7 0 0 0 2.9 1.2l.1-.1a1.7 1.7 0 0 1 2.4 2.4l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.2a1.7 1.7 0 0 1 0 3.4h-.2a1.7 1.7 0 0 0-1.2 2.9Z"/></svg><span>Configuración</span></span>
+      </nav>
+
+      <div class="pie-barra-lateral">
+        <div class="nota-espacio"><span class="punto-espacio" aria-hidden="true"></span><span>Espacio de trabajo<br><strong>CANELA</strong></span></div>
+        <a class="item-menu enlace-cierre" href="../Login/index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5m5 5H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>
+          <span>Cerrar sesión</span>
+        </a>
+      </div>
+      </div>
+    </aside>
+
+    <main class="contenido-principal">
+      <header class="barra-superior">
+        <div class="migas-pan"><span>CANELA</span><span class="separador-migas">/</span><strong>Dashboard</strong></div>
+        <div class="area-cuenta" aria-label="Información de la sesión">
+          <span class="avatar-cuenta" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+          </span>
+          <span class="datos-cuenta"><strong>Sesión actual</strong><small>Rol no disponible</small></span>
+        </div>
+      </header>
+
+      <div class="contenido-pagina">
+        <section class="encabezado-pagina" aria-labelledby="titulo-pagina">
+          <div>
+            <p class="etiqueta-pagina">RESUMEN DE OPERACIÓN</p>
+            <h1 id="titulo-pagina">Dashboard</h1>
+            <p class="descripcion-pagina">Una vista general de tu inventario y actividad.</p>
+          </div>
+          <span class="estado-datos"><span aria-hidden="true"></span>Datos aún no conectados</span>
+        </section>
+
+        <section class="resumen-grid" aria-label="Resumen del inventario">
+          <article class="tarjeta-resumen">
+            <div class="encabezado-tarjeta"><span class="etiqueta-tarjeta">Productos registrados</span><span class="icono-tarjeta icono-azul" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m4 7 8-4 8 4-8 4-8-4Z"/><path d="M4 12l8 4 8-4M4 17l8 4 8-4"/></svg></span></div>
+            <p class="valor-tarjeta">—</p><p class="pie-tarjeta">Disponible al conectar los datos</p>
+          </article>
+          <article class="tarjeta-resumen">
+            <div class="encabezado-tarjeta"><span class="etiqueta-tarjeta">Existencias bajas</span><span class="icono-tarjeta icono-ambar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 2.8 19h18.4L12 3Z"/><path d="M12 9v4m0 3h.01"/></svg></span></div>
+            <p class="valor-tarjeta">—</p><p class="pie-tarjeta">Disponible al conectar los datos</p>
+          </article>
+          <article class="tarjeta-resumen">
+            <div class="encabezado-tarjeta"><span class="etiqueta-tarjeta">Lotes próximos a vencer</span><span class="icono-tarjeta icono-rosa" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="16" rx="2"/><path d="M8 3v5m8-5v5M4 10h16m-8 3v4m-2-2h4"/></svg></span></div>
+            <p class="valor-tarjeta">—</p><p class="pie-tarjeta">Disponible al conectar los datos</p>
+          </article>
+          <article class="tarjeta-resumen">
+            <div class="encabezado-tarjeta"><span class="etiqueta-tarjeta">Movimientos recientes</span><span class="icono-tarjeta icono-verde" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h12m0 0-3-3m3 3-3 3M20 17H8m0 0 3-3m-3 3 3 3"/></svg></span></div>
+            <p class="valor-tarjeta">—</p><p class="pie-tarjeta">Disponible al conectar los datos</p>
+          </article>
+        </section>
+
+        <section class="contenido-grid" aria-label="Análisis y alertas">
+          <article class="panel panel-analisis">
+            <div class="encabezado-panel">
+              <div><h2>Flujo de inventario</h2><p>Entradas y salidas a lo largo del tiempo</p></div>
+              <span class="etiqueta-panel">ANÁLISIS</span>
+            </div>
+            <div class="grafico-vacio" role="status">
+              <span class="ilustracion-vacia ilustracion-grafico" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M7 39.5h34M10 35V24h7v11m7 0V13h7v22m7 0V19h7v16" /><path d="m9 18 11-7 9 3 10-8" /></svg>
+              </span>
+              <strong>El análisis aparecerá aquí</strong>
+              <span>Conecta la base de datos para visualizar entradas y salidas.</span>
+            </div>
+            <div class="leyenda-grafico" aria-label="Series del análisis"><span><i class="punto-leyenda punto-entrada"></i>Entradas</span><span><i class="punto-leyenda punto-salida"></i>Salidas</span></div>
+          </article>
+
+          <article class="panel panel-alertas">
+            <div class="encabezado-panel">
+              <div><h2>Alertas prioritarias</h2><p>Elementos que requieren atención</p></div>
+              <span class="contador-alerta">—</span>
+            </div>
+            <div class="alertas-vacias" role="status">
+              <span class="ilustracion-vacia ilustracion-alerta" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 7 4.5 40h39L24 7Z"/><path d="M24 18v10m0 6h.01"/></svg></span>
+              <strong>Sin alertas disponibles</strong>
+              <span>Las alertas se mostrarán cuando haya datos de inventario.</span>
+            </div>
+          </article>
+        </section>
+
+        <section class="panel panel-movimientos" aria-labelledby="movements-title">
+          <div class="encabezado-panel encabezado-movimientos">
+            <div><h2 id="movements-title">Movimientos recientes</h2><p>Últimas entradas y salidas registradas</p></div>
+            <span class="nota-tabla">Se mostrarán al conectar los datos</span>
+          </div>
+          <div class="contenedor-tabla">
+            <table>
+              <thead><tr><th scope="col">Fecha</th><th scope="col">Producto</th><th scope="col">Tipo de movimiento</th><th scope="col">Cantidad</th><th scope="col">Usuario responsable</th></tr></thead>
+              <tbody><tr><td colspan="5"><div class="tabla-vacia"><span class="marcador-tabla-vacia" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v15H4zM8 3v4m8-4v4M4 10h16m-9 4h2m-2 3h2"/></svg></span><span><strong>Aún no hay movimientos</strong><small>Los movimientos registrados aparecerán en esta tabla.</small></span></div></td></tr></tbody>
+            </table>
+          </div>
+        </section>
+        <footer class="pie-pagina"><span>CANELA <span aria-hidden="true">·</span> Sistema de gestión de inventario</span><span>Los datos se mostrarán al conectar la base de datos.</span></footer>
+      </div>
+    </main>
+  </div>
+  <script>
+    const botonMenuMovil = document.querySelector('.boton-menu-movil');
+    const barraLateral = document.querySelector('.barra-lateral');
+
+    botonMenuMovil.addEventListener('click', () => {
+      const menuAbierto = barraLateral.classList.toggle('menu-abierto');
+      botonMenuMovil.setAttribute('aria-expanded', String(menuAbierto));
+      botonMenuMovil.setAttribute('aria-label', menuAbierto ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
+    });
+  </script>
+</body>
+</html>

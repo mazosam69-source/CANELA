@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Sistema Web | CANELA</title>
+</head>
+<body>  
+  
+  <div class = "contenedor"> 
+
+    <div class="lado-izquierdo">
+
+      <h1> CANELA</h1><br>
+      <h1> Sistema web Inteligente para la gestion de Inventarios </h1><br><br><br>
+      <p>Administre Productos, Inventario y Realice Movimientos de Forma Rapida, Segura y Eficiente </p><br>
+      
+      <span class="version ">Versión 2.0.0</span>
+
+    </div> 
+
+    <div class="lado-derecho">
+
+            <h1 class= "bienvenidos"> Bienvenidos </h1>
+                <br><br><br>
+            <p> Ingrese sus Credenciales Para acceder al Sistema </p><br>
+        
+        <form class="formulario" id="formularioLogin">
+
+          <label for="usuario">Ingrese su usuario o correo Electronico</label>
+          <input 
+              type="text" 
+              id="usuario" 
+              name="usuario" 
+              placeholder="Ingresa tu usuario"
+              required
+          >
+
+          <br><br>
+
+          <label for="contrasena">Contraseña</label>
+          <div class="campo-contrasena">
+            <input
+                type="password"
+                id="contrasena"
+                name="contrasena"
+                placeholder="Ingresa tu contraseña"
+                required
+            >
+            <button class="boton-ojo" type="button" id="mostrarContrasena" aria-label="Mostrar contraseña" title="Mostrar contraseña">&#128065;</button>
+          </div>
+
+          <br><br>
+
+        </form>
+
+           <a href="../OLVcontraseña/index.html">
+              ¿Olvidaste tu contraseña?
+          </a>
+
+             <br>
+             
+            <a href="../SINcuenta/Index.html">
+              ¿no tiene cuenta?
+            </a>
+          
+          <br><br>
+
+          <button type="submit" form="formularioLogin">
+              Iniciar sesión
+          </button>
+        
+    </div>
+    
+  </div>
+  
+  <script src="script.js" defer></script>
+</body>
+</html>
