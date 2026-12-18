@@ -26,6 +26,7 @@ h1.bienvenidos{margin-bottom: 20px; font-size: 50px; }
 
 button{width: 40%; padding: 10px; font-size: 20px; background-color: #2563EB; color: white; border-radius: 5px; cursor: pointer; }
 button:hover, button:focus-visible { background-color: #1d4ed8; }
+.buttonLogiCode{width: 40%; padding: 10px; font-size: 20px; background-color: #2563EB; color: white; border-radius: 5px; cursor: pointer;}
 
 .campo-contrasena { position: relative; width: 100%; }
 .campo-contrasena input { padding-right: 52px; }
